@@ -1,4 +1,4 @@
-# How to deploy BingoSurvey (in production mode)
+# How to deploy BingoSurvey (Production)
 Thanks to snorklerjoe for the Docker deployment setup and instructions!
 
 Docker-Compose is used to create two containers--
